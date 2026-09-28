@@ -24,3 +24,5 @@
   language_version: python3
   require_serial: true
   types: [gdscript]
+  args: [--max-complexity=10]
+
